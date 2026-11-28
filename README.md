@@ -1,5 +1,6 @@
 # Plurality voter control with full radius-two bundles
 
+[![Lean · radius-two voter gadget](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/plurality-control-radius-two-bundles/actions/workflows/pdf.yml) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570446.svg)](https://doi.org/10.5281/zenodo.24570446)
 
 Deciding whether adding the bundles of at most k leaders makes a candidate a plurality co-winner is NP-complete when each bundle contains exactly the potential voters within two adjacent swaps of its leader and has at most three voters. The hardness holds when the distance graph is a disjoint union of induced five-vertex paths. This resolves Chen’s radius-two, size-three case.
@@ -28,3 +29,7 @@ The [recorded replay](verification/results/replay.txt) covers 225 small matching
 ## Cite
 
 DannyExperiments. *Plurality voter control with full radius-two bundles*. Version 1.0.0, 27 November 2026. [Version DOI](https://doi.org/10.5281/zenodo.24570446).
+
+## Lean verification
+
+For the five displayed ballot prefixes, Kendall distance at most two gives exactly the closed path neighborhoods. Lean also checks the three first-place vote lists of the neighborhoods containing the preferred voter. The separation between components, score constraints, and matching reduction are proved in the paper. [Lean source and replay](formalization/README.md)
